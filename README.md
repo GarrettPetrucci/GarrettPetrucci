@@ -10,12 +10,12 @@ Outside of work, I design and build personal projects that combine data engineer
 
 | Project | What it does | Technologies & skills |
 | --- | --- | --- |
-| [AI Job Application Engine](https://github.com/GarrettPetrucci/ai-job-application-engine) | End-to-end application workflow with job discovery, eligibility scoring, specialist AI agents, evidence-backed documents, human approvals and submission verification. Public repository includes a safe synthetic demo. | Python, SQLite, LLM orchestration, Playwright, data validation, testing |
+| [AI Job Application Engine](https://github.com/GarrettPetrucci/ai-job-application-engine) | End-to-end application workflow for data, analytics and AI/ML roles, with job discovery, eligibility scoring, specialist AI agents, evidence-backed documents, human approvals and submission verification. Public repository includes a safe synthetic demo. | Python, SQLite, LLM orchestration, Playwright, data validation, testing |
 | [DEN Fantasy Analytics](https://github.com/GarrettPetrucci/den-fantasy-analytics) | Multi-source NFL data platform with player identity matching, weekly ETL, reconciled statistics, evidence-based injury analysis and interactive rankings. Includes a 502-player historical replay and synthetic product demo. | Python, Apache Airflow, PostgreSQL, ETL, Ollama experiments, JavaScript |
 | [NBA Live Tracker](https://github.com/GarrettPetrucci/nba-live-tracker) | Live sports data pipeline integrating NBA and ESPN feeds, provider fallback, player history, lineup tracking and observed stat-change detection. | Python, FastAPI, REST APIs, SSE, JavaScript, Playwright |
 | [Things to Do Near Me](https://github.com/GarrettPetrucci/things-to-do-near-me) | Full-stack event discovery platform with incremental ingestion, deduplication, geospatial search, local LLM extraction and experimentally evaluated recommendations. | Python, PostgreSQL, FastAPI, React, Leaflet, Qwen, embeddings |
 | [Mini HQ Python Orchestrator](https://github.com/GarrettPetrucci/mini-hq-python-orchestrator) | Historical desktop orchestration system with scheduled operations, dependencies, isolated subprocesses, run monitoring and interruption recovery safeguards. | Python, Tkinter, SQLite, concurrency, Windows IPC |
-| [Weekly PPR Consensus Rankings](https://github.com/GarrettPetrucci/weekly-ppr-consensus-rankings) | Earlier automated pipeline that combines multiple sources of weekly player rankings and projections into standardized consensus rankings and an interactive dashboard. | Python, data aggregation, HTML, analytics |
+| [Weekly PPR Consensus Rankings](https://github.com/GarrettPetrucci/weekly-ppr-conensus-rankings) | Earlier automated pipeline that combines multiple sources of weekly player rankings and projections into standardized consensus rankings and an interactive dashboard. | Python, data aggregation, HTML, analytics |
 
 ## Technical Skills
 
